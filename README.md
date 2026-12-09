@@ -1,6 +1,6 @@
-# MH — OpenStreetMap places and cities
+# Marshall Islands — OpenStreetMap places and cities
 
-The named places and the cities of **MH** (MH), cut so
+The named places and the cities of **Marshall Islands** (MH), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
